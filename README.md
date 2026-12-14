@@ -1,16 +1,17 @@
-# AWS Cloud Foundations – MCQ Revision (CSE3015)
-
-Mobile-friendly revision site for the CSE3015 AWS syllabus (AWS Academy Cloud Foundations / CLF-C02).
+# AWS Cloud Foundations – MCQ & Theory Revision (CSE3015)
 
 **Live site:** https://vishalk1604.github.io/awsMCQ/
 
-- 11 modules, 185 MCQs, each with an explanation
-- Theory notes for every module (tables, key facts, memory tricks)
-- Options are shuffled, and multi-select ("Choose TWO") questions are supported
-- 30-question mock test with a pass/fail score and a list of weak modules
-- "Mistakes" page to re-attempt wrong answers
-- Progress saved in the browser (localStorage), with dark mode support
-- Links to free official AWS and NIST study PDFs
+A phone-friendly revision app for the CSE3015 AWS syllabus (AWS Academy Cloud Foundations).
+
+- **277 MCQs** across 11 modules and 67 syllabus topics. Each question has an explanation and a link to its theory section.
+- **One question at a time.** Tap to answer, swipe or press Next, and jump around with the question map.
+- **Weak-question tracking.** Wrong answers go on a weak list. A question leaves the list after you answer it correctly twice.
+- **Mock tests** (15/30/50/65 questions). Your weak questions fill up to half the test, then questions you haven't seen yet. Practice mode gives instant feedback. Exam mode is timed and grades at the end, with results by module and a list of topics to revise.
+- **Syllabus checklist** for every module, showing which topics are mastered, in progress or weak.
+- **Theory handbook** with notes for every topic, full-text search, and "mark as read".
+- **Confusion busters**: side-by-side comparisons of similar services (EBS/EFS/S3/FSx, Storage Gateway/DataSync, pricing options, compute options, global infrastructure and more), a numbers cheat sheet and a keyword → service map.
+- Progress is saved in your browser. Dark mode is supported.
 
 | # | Module |
 |---|--------|
@@ -26,6 +27,4 @@ Mobile-friendly revision site for the CSE3015 AWS syllabus (AWS Academy Cloud Fo
 | 10 | Amazon S3 & Storage Classes |
 | 11 | Amazon S3 Glacier, Amazon EFS & AWS Storage Gateway |
 
-Plain HTML/CSS/JS with no build step. Questions live in `data-a.js` (modules 1–6) and `data-b.js` (modules 7–11).
-
-Questions were written for this syllabus, drawing on public CLF-C02 practice sets (CertSafari, Whizlabs, Educative) and AWS documentation.
+It's plain HTML/CSS/JS with no build step. The questions and theory for each module live in `js/d1.js` to `js/d4.js`, and the comparisons in `js/compare.js`.
